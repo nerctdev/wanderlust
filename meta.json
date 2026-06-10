@@ -1,0 +1,19 @@
+{
+  "name": "Wanderlust",
+  "description": "Premium travel companion app with interactive world map, itinerary builder, cost estimator, packing checklist, and cultural tips.",
+  "tech": ["Vite", "React", "TypeScript", "Leaflet"],
+  "theme": "dark-navy",
+  "features": [
+    "Interactive world map with Leaflet",
+    "Trip form and destination management",
+    "Day-by-day itinerary builder",
+    "Cost estimator with auto-calculations",
+    "Pre-populated packing checklist",
+    "Cultural tips for 20 countries",
+    "Climate data for 50 cities",
+    "PDF export and URL sharing",
+    "localStorage persistence"
+  ],
+  "author": "Wanderlust Team",
+  "version": "1.0.0"
+}
